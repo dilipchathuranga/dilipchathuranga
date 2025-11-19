@@ -1,7 +1,7 @@
 ![Software Engineer Banner](https://github.com/dilipchathuranga/dilipchathuranga/blob/main/profile.gif)
 
 ### Hi there! I am Dilip Here 👋 
-[![Linkedin: Dilip](https://img.shields.io/badge/-Dilip Chathuranga-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/dilip-chathuranga-b005bb144/)](https://www.linkedin.com/in/dilip-chathuranga-b005bb144/)
+[![Linkedin: Dilip](https://img.shields.io/badge/-Dilip-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/dilip-chathuranga-b005bb144/)](https://www.linkedin.com/in/dilip-chathuranga-b005bb144/)
 <hr>
 
 🔭 Currently, I'm working on pushing the boundaries of software engineering.
